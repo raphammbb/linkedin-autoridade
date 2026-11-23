@@ -70,7 +70,7 @@ Formato sugerido é ponto de partida, não regra rígida — pode trocar texto�
 33. O sinal de que marketing e atendimento estão realmente alinhados (e o de que só fingem) — *texto*
 34. [USADA — semana 44] Um aprendizado sobre o mercado LATAM que mudou como penso conteúdo B2B — *carrossel*
 55. O que decide se um case B2B convence: o número isolado ou o contexto em volta dele — *texto*
-56. Marketing e vendas medindo coisas diferentes: o sintoma mais comum e como ele aparece numa reunião — *texto*
+56. [USADA — artigo 25/11] Marketing e vendas medindo coisas diferentes: o sintoma mais comum e como ele aparece numa reunião — *texto*
 57. Por que o ciclo de decisão mais longo do B2B pede outro tipo de prova social, não menos prova — *carrossel*
 
 ## Pilar 4 — Carreira e aprendizado em público (15%)

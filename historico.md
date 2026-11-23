@@ -36,3 +36,4 @@ Atualizado a cada lote gerado pela skill `linkedin-autoridade-semanal`.
 | 04/11/2026 | Quarta | Carreira e aprendizado (4) | Artigo | Como avaliar talento de marketing sem olhar só pro tempo de experiência (42) | rascunho (publicar 12h) |
 | 11/11/2026 | Quarta | Conteúdo & copy (2) | Artigo | O que decide se um texto com IA ainda tem a sua voz (43, nova) | rascunho (publicar 12h) |
 | 18/11/2026 | Quarta | IA aplicada ao marketing (1) | Artigo | Três perguntas que separam um prompt genérico de um prompt com critério de negócio (44) | rascunho (publicar 12h) |
+| 25/11/2026 | Quarta | Marketing B2B e HR Tech (3) | Artigo | O primeiro sinal de que marketing e vendas não medem o mesmo sucesso (56) | rascunho (publicar 12h) |
