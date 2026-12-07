@@ -35,7 +35,7 @@ Formato sugerido é ponto de partida, não regra rígida — pode trocar texto�
 45. O erro mais comum ao pedir pra uma IA "escrever como a marca": falta de restrição, não falta de exemplo — *texto*
 46. Por que mais contexto num prompt nem sempre melhora a resposta, e onde essa regra vira armadilha — *texto*
 47. Como separar a tarefa que uma IA executa bem da tarefa que só parece simples mas exige julgamento humano — *carrossel*
-48. O que checar antes de confiar num dado trazido por IA numa pesquisa de mercado — *texto*
+48. [USADA — artigo 09/12] O que checar antes de confiar num dado trazido por IA numa pesquisa de mercado — *texto*
 49. Por que times de marketing que usam a mesma IA ainda produzem resultado muito diferente — *texto*
 50. O critério que decide entre revisar uma resposta de IA linha por linha ou descartar e pedir de novo — *carrossel*
 
