@@ -52,7 +52,7 @@ Formato sugerido é ponto de partida, não regra rígida — pode trocar texto�
 25. [SUSPENSA 07/10: narra o sistema ou processo do Rapha] Como analiso a estrutura de um carrossel de outro criador sem copiar o conteúdo dele — *texto*
 26. [USADA — semana 45] Um erro comum de copy que só percebi depois de revisar dezenas de posts seguidos — *texto*
 43. [USADA — artigo 11/11] O que separa um texto com IA que tem voz própria de um texto genérico bem escrito: três perguntas de teste antes de publicar — *texto*
-51. O teste de uma frase: como saber se uma abertura de texto prende ou deixa o leitor ir embora — *texto*
+51. [USADA — artigo 16/12] O teste de uma frase: como saber se uma abertura de texto prende ou deixa o leitor ir embora — *texto*
 52. Por que corrigir gramática não resolve um texto sem argumento: o critério pra revisar o que importa primeiro — *texto*
 53. A diferença entre um CTA que pede atenção e um CTA que pede uma decisão — *carrossel*
 54. Como ler a métrica de um post pra saber se o problema foi o gancho ou foi a promessa — *texto*
