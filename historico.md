@@ -40,3 +40,4 @@ Atualizado a cada lote gerado pela skill `linkedin-autoridade-semanal`.
 | 02/12/2026 | Quarta | Carreira e aprendizado (4) | Artigo | A pergunta que revela mais sobre um júnior de marketing do que qualquer teste técnico (58) | rascunho (publicar 12h) |
 | 09/12/2026 | Quarta | IA aplicada ao marketing (1) | Artigo | Três checagens antes de confiar num dado de pesquisa de mercado trazido pela IA (48) | rascunho (publicar 12h) |
 | 16/12/2026 | Quarta | Conteúdo & copy (2) | Artigo | O teste de uma frase pra saber se a abertura de um texto funciona (51) | rascunho (publicar 12h) |
+| 23/12/2026 | Quarta | IA aplicada ao marketing (1) | Artigo | Por que times com a mesma IA chegam a resultados tão diferentes (49) | rascunho (publicar 12h) |
