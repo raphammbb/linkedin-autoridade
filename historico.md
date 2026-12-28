@@ -41,3 +41,4 @@ Atualizado a cada lote gerado pela skill `linkedin-autoridade-semanal`.
 | 09/12/2026 | Quarta | IA aplicada ao marketing (1) | Artigo | Três checagens antes de confiar num dado de pesquisa de mercado trazido pela IA (48) | rascunho (publicar 12h) |
 | 16/12/2026 | Quarta | Conteúdo & copy (2) | Artigo | O teste de uma frase pra saber se a abertura de um texto funciona (51) | rascunho (publicar 12h) |
 | 23/12/2026 | Quarta | IA aplicada ao marketing (1) | Artigo | Por que times com a mesma IA chegam a resultados tão diferentes (49) | rascunho (publicar 12h) |
+| 30/12/2026 | Quarta | Marketing B2B e HR Tech (3) | Artigo | Como avaliar um case B2B sem se deixar levar pelo número isolado (55) | rascunho (publicar 12h) |
